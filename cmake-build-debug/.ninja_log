@@ -1,0 +1,6 @@
+# ninja log v6
+3	102	7851920114460834	CMakeFiles/zhiszhenxianxingbiao.dir/main.c.obj	36b2304bb82e834a
+123	235	7851920115650627	zhiszhenxianxingbiao.exe	4fa8d9e4a465335a
+19	342	7851904199265734	CMakeFiles/zhiszhenxianxingbiao.dir/LinkNode.c.obj	db2cd712c6747bd8
+18	118	7851920114608370	CMakeFiles/zhiszhenxianxingbiao.dir/Source_File/LinkNode.c.obj	513756a53ad6b6e2
+32	122	7851920114750627	CMakeFiles/zhiszhenxianxingbiao.dir/Source_File/CycleLinkNode.c.obj	875fb468d1b23790
